@@ -1,28 +1,26 @@
-<h2 align="center">Mateus Chagas Tomas</h2>
+## Mateus Chagas Tomas
 
-<p align="center">
-Trabalho com automação e dados numa fábrica de água mineral no Espírito Santo.<br>
-Curso Sistemas de Informação na UVV.
-</p>
+Automação industrial e sistemas de dados
 
-<br>
+Atuo na área de Excelência Operacional da Água Pedra Azul, indústria de água mineral no Espírito Santo, onde desenvolvo os sistemas internos de produção, energia e manutenção. Graduando em Sistemas de Informação pela UVV.
 
-Hoje passo a maior parte do tempo em três sistemas que desenvolvi para a fábrica:
+### Projetos
 
-- **AVIO**, que mostra o OEE e as paradas das 5 linhas de envase em tempo real, a partir de sensores nas máquinas.
-- **SAVA**, que acompanha a vibração dos motores dos compressores. Quando algo foge do normal, um agente com DeepSeek escreve o diagnóstico para a manutenção.
-- **FASE**, que monitora a energia da fábrica e usa IA para analisar o consumo.
+| Sistema | Descrição | Tecnologias |
+|---|---|---|
+| **AVIO** | OEE e paradas em tempo real nas 5 linhas de envase da fábrica | Python, Modbus TCP, Azure SQL, JavaScript |
+| **SAVA** | Monitoramento de vibração dos compressores, com detecção de anomalias e agente de IA para diagnóstico | Python, machine learning, DeepSeek API |
+| **FASE** | Monitoramento de energia da fábrica, com análises de consumo feitas por IA | Python, Modbus TCP, Azure SQL, DeepSeek API |
 
-Os repositórios são privados porque os sistemas são da empresa, mas posso mostrar tudo funcionando.
+Repositórios privados, de uso interno. Demonstrações disponíveis mediante solicitação.
 
-<br>
+### Tecnologias
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,nodejs,cpp,html,css,postgres,sqlite,supabase,azure,cloudflare,netlify,git,figma" />
-</p>
+<img src="https://skillicons.dev/icons?i=py,js,nodejs,cpp,html,css,postgres,sqlite,supabase,azure,cloudflare,netlify,git,figma" />
 
-<p align="center">Também trabalho com CLP Delta, Modbus TCP, MQTT, VTScada e Power BI.</p>
+**Automação:** CLP Delta, Modbus TCP, MQTT, VTScada
+**Dados:** SQL, Power BI, Excel avançado
 
-<br>
+### Contato
 
-Contato: mateuskojo@gmail.com
+mateuskojo@gmail.com
