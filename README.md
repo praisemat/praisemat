@@ -5,7 +5,6 @@
   Sou algo entre TI, TA e chão de fábrica: desenvolvo sistemas internos<br>
   e cuido da automação de todas as linhas de produção.
   <br><br>
-  Meu sonho é exterminar todas as planilhas de Excel do planeta.
 </p>
 
 <br>
