@@ -1,7 +1,9 @@
-## Mateus Chagas Tomas
+### Mateus Chagas Tomas
 
-Automação industrial e sistemas de dados. Trabalho na Água Pedra Azul, no Espírito Santo, e curso Sistemas de Informação na UVV.
+Desenvolvo sistemas de produção, energia e manutenção para a Água Pedra Azul, indústria de água mineral no Espírito Santo. Trabalho principalmente com Python, SQL e integração de equipamentos industriais (CLP, Modbus e MQTT).
 
-A maior parte do que desenvolvo fica em repositórios privados da empresa, como o AVIO (OEE e paradas), o SAVA (análise de vibração com IA) e o FASE (monitoramento de energia). Aqui ficam meus projetos pessoais e estudos.
+Esta conta reúne os sistemas que desenvolvo para a empresa e alguns projetos pessoais. Todos os repositórios são privados.
 
-<img src="https://skillicons.dev/icons?i=py,js,nodejs,cpp,postgres,sqlite,supabase,azure,git,figma" />
+> Acesso aos repositórios ou demonstração dos sistemas liberados mediante solicitação.
+
+mateuskojo@gmail.com
